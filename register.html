@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Person Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f5f9;
+            padding: 25px;
+        }
+
+        .container {
+            background: white;
+            max-width: 550px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button, a {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #1769aa;
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Person Registration</h2>
+
+    <form action="/register" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="full_name" required>
+
+        <label>Person ID</label>
+        <input type="text" name="person_id" required>
+
+        <label>Category</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option value="Visitor">Visitor</option>
+            <option value="Patient">Patient</option>
+            <option value="Worker">Worker</option>
+            <option value="Officer">Officer</option>
+            <option value="Admin">Admin</option>
+        </select>
+
+        <label>Purpose</label>
+        <textarea name="purpose" required></textarea>
+
+        <label>Department</label>
+        <input type="text" name="department">
+
+        <label>Assigned Block</label>
+        <select name="assigned_block" required>
+            <option value="">Select Block</option>
+            <option value="Block A">Block A</option>
+            <option value="Block B">Block B</option>
+            <option value="Block C">Block C</option>
+            <option value="Block D">Block D</option>
+        </select>
+
+        <label>Clearance Level</label>
+        <select name="clearance_level" required>
+            <option value="">Select Clearance Level</option>
+            <option value="1">Level 1 - Visitor</option>
+            <option value="2">Level 2 - Patient</option>
+            <option value="3">Level 3 - Worker</option>
+            <option value="4">Level 4 - Officer/Admin</option>
+        </select>
+
+        <label>Valid From</label>
+        <input type="date" name="valid_from" required>
+
+        <label>Valid Until</label>
+        <input type="date" name="valid_until" required>
+
+        <button type="submit">Register and Generate QR</button>
+
+    </form>
+
+    <br><br>
+
+    <a href="/">Home</a>
+
+</div>
+
+</body>
+</html>
